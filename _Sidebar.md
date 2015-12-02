@@ -6,7 +6,7 @@
 ***
 
 [`ProbeScan`](ProbeScan) ([args](ProbeScan#arguments), [opts](ProbeScan#options), [ex](ProbeScan#example))
-<br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options))
+<br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
 <br>[`ProbeGetPointList`](ProbeGetPointList) ([opts](ProbeGetPointList#options), [ex](ProbeGetPointList#example))
 
 ***
