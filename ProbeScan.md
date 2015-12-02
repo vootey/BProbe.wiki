@@ -1,0 +1,65 @@
+`ProbeScan` performs the actual scanning procedure. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). For more information it is referred to TODO.
+
+### How to use `ProbeScan`
+
+Before going into the details, one should loose a few words on how to use this method. First of all, the method `ProbeScan` can be used like any other function in Mathematica. In addition to that there are some niceties which provide a more comfortable usage in real life:
+
+Since `ProbeScan` might need quite a lot of time to finish its calculation, it would be quite bothersome to always wait for it to finish and only afterwards check the data to perhaps find out that the whole calculation did not make sense at all. On the other hand, you might want to know the current progress of the generated data, check something, and later resume the procedure.
+
+To resolve this issue, the package remembers the current state of the calculation independent of the state of `ProbeScan`. That means, in practice, you can start the calculation by calling `ProbeScan`. Then, after a while, one can abort the procedure in Mathematica (e.g. via the key combination `[Alt] + [.]` and later resume it with the same call `ProbeScan`.
+
+Of course, this immediately raises the question, how to start a completely new calculation. To this purpose, one can use the method `ProbeReset`, or just reinitialize the whole package with [`ProbeInit`](ProbeInit).
+
+During the calculation, its progress is indicated by the Mathematica-[`Monitor`](https://reference.wolfram.com/language/ref/Monitor.html) function. It shows you
+* the number of already gathered points,
+* the number of points which are in the queue for processing,
+* the number of rejected points (due to [options](#options)).
+
+
+### Arguments
+
+`ProbeScan` has the following (non-optional) argumnts:
+
+Arguments | Description
+:--------:|:------------
+`dimension`| The dimension of the semi-classical limit as manifold. This number has to be decided on the given hierarchy of eigenvalues of the Hesse matrix at the starting point. The number of "small" eigenvalues corresponds to the dimension. In principle, one could try to automatically select the dimension by quantifying the hierarchy. However, this is not implemented for now. Of course, the argument has to be an integer.
+`stepsize`| The step size is a number which directly influences the resolution of the rasterized manifold. On the one hand, it has to be sufficiently small to get a "good" approximation to the semi-classical limit as manifold. On the other hand, it has to be large enough to be computationally manageable.<br>[The computational effort grows with (1/s)^n where s is the step size and n the dimension of the manifold.]
+
+
+
+### Options
+
+`ProbeScan` admits the following options:
+
+Options | Description | Example
+:------:|:------------|:--------
+`MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface". In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant.<br>The default value is `False`. | `MinimalSurface->True`
+`MaxFunctionValue` | If this value is set, the procedure only collects points whose function value is below this number. The default value is ∞. | `MaxFunctionValue->2.1`
+`MaxEVRatio` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The ratio λ/Λ of the largest "small" eigenvalue λ and the smallest "large" eigenvalue Λ quantifies the quality of the hierarchy. The maximal allowed ratio for collected points can be set with this option.<br>The default value is ∞. | `MaxEVRatio->0.01`
+`MaxGradient` | Also, the rasterizing procedure breaks down if the magnitude of the gradient at a point gets too big compared to the "large" eigenvalues of the Hesse matrix. This option allows to set the maximal allowed magnitude of the gradient.<br>The default value is ∞. | `MaxGradient->0.3`
+`LogFile` | All steps in the procedure can be logged into a log file. Admittedly, there is a lot of room for improvements concerning readability of the log, especially if the log content grows. But it seems useful at least when examining the first few steps of the procedure. However, the logging infrastructure is in place and can easily be modified/expanded. | `LogFile->'~/log/example.log'`
+
+
+#### A word on the options `MaxFunctionValue`, `MaxEVRatio` and `MaxGradient`
+It is clear that there really is a lot of room for improvements regarding these options. Partly, they could be
+automatized and maybe completely removed in the end. However, they were kept, because they allow the user to experiment with a given example in various ways and hence increase the flexibility of this application. Nevertheless, the user is left with the problem of fine tuning these parameters to get the best possible approximation of the semi-classical limit.
+
+These problems mostly do not exist, if the semi-classical limit is an "minimal surface". In this case, the option [`MinimalSurface`](#options) can be used.
+
+
+
+### Example
+```Mathematica
+<< BProbe`
+
+t = PauliMatrix[{1,2,3}];
+ProbeInit[t];
+ProbeScan[2, 0.1, MinimalSurface->True];
+```
+The first three calls are familiar from our first [example](ProbeInit#example).
+The last call takes a few seconds while it calculates a point cloud corresponding to the semi-classical
+limit of the fuzzy brane defined by the 3 Pauli matrices.
+
+See [ProbeGetPointList](ProbeGetPointList) for information on how to retrieve this point cloud.
+
+The result will be an approximation to the unit sphere embedded in R^3.
