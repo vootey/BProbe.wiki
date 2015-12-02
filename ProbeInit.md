@@ -1,5 +1,4 @@
-The method `ProbeInit` expects a `List` of `d` matrices as argument. These matrices
-constitute the quantized embedding functions ![](http://mathurl.com/hedtgtf.png). In this sense they define the fuzzy brane embedded in ![](http://mathurl.com/jswxa39.png).
+The method `ProbeInit` expects a list of d matrices as argument. These matrices constitute the quantized embedding functions ![](http://mathurl.com/hedtgtf.png). In this sense they define the fuzzy brane embedded in [](http://mathurl.com/jswxa39.png).
 
 * This method takes care of building the appropriate (Laplace-/Dirac-) operator for you which is needed to perform the rasterizing procedure.
 
@@ -17,7 +16,7 @@ constitute the quantized embedding functions ![](http://mathurl.com/hedtgtf.png)
 
 Argument | Description
 :-------:|:-------------
-`list_of_matrices`     | These matrices constitute the quantized embedding functions ![](http://mathurl.com/hedtgtf.png). They have to be provided in the form of a Mathematica-`List[]`.
+`list_of_matrices`     | These matrices constitute the quantized embedding functions ![](http://mathurl.com/hedtgtf.png). They have to be provided in the form of a Mathematica-[`List`](https://reference.wolfram.com/language/ref/List.html).
 
 
 
@@ -28,7 +27,7 @@ Argument | Description
 Options | Description | Example
 :------:|:------------|:-------
 `Probe` | Possible option values are "Laplace" (for bosonic strings) or "Dirac" (for fermionic strings). The default value is "Laplace". |  `Probe->"Dirac"`
-`Subspace` | If one is only interested in a certain subspace ![](http://mathurl.com/plpn9q4.png) of the target space ![](http://mathurl.com/jfsg5e4.png), it is possible to specify a `List` of numbers ![](http://mathurl.com/halaj5j.png) which selects the subspace ![](http://mathurl.com/j7lgyqb.png). The one-dimensional subspace ![](http://mathurl.com/nmxqdkt.png)  corresponds to the i-th quantized embedding function in the `List` which was provided as argument. Of course, the dimension m of the subspace ![](http://mathurl.com/plpn9q4.png) has to be smaller than the dimension d of the target space ![](http://mathurl.com/jswxa39.png). If this option is omitted, no subspace selection takes place. | `Subspace->{1,3,5}`
+`Subspace` | If one is only interested in a certain subspace ![](http://mathurl.com/plpn9q4.png) of the target space ![](http://mathurl.com/jfsg5e4.png), it is possible to specify a [`List`](https://reference.wolfram.com/language/ref/List.html) of numbers ![](http://mathurl.com/halaj5j.png) which selects the subspace ![](http://mathurl.com/j7lgyqb.png). The one-dimensional subspace ![](http://mathurl.com/nmxqdkt.png)  corresponds to the i-th quantized embedding function in the [`List`](https://reference.wolfram.com/language/ref/List.html) which was provided as argument. Of course, the dimension m of the subspace ![](http://mathurl.com/plpn9q4.png) has to be smaller than the dimension d of the target space ![](http://mathurl.com/jswxa39.png). If this option is omitted, no subspace selection takes place. | `Subspace->{1,3,5}`
 `StartingPoint` | Under some circumstances it might make sense to use different starting points than the automatically determined one. In this case the user can specify a point in ![](http://mathurl.com/plpn9q4.png) via a `List` of m values. | `StartingPoint->{0.1,0.2,5.}` |
 
 
