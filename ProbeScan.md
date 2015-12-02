@@ -6,7 +6,7 @@ Before going into the details, one should loose a few words on how to use this m
 
 Since `ProbeScan` might need quite a lot of time to finish its calculation, it would be quite bothersome to always wait for it to finish and only afterwards check the data to perhaps find out that the whole calculation did not make sense at all. On the other hand, you might want to know the current progress of the generated data, check something, and later resume the procedure.
 
-To resolve this issue, the package remembers the current state of the calculation independent of the state of `ProbeScan`. That means, in practice, you can start the calculation by calling `ProbeScan`. Then, after a while, one can abort the procedure in Mathematica (e.g. via the key combination `[Alt] + [.]` and later resume it with the same call `ProbeScan`.
+To resolve this issue, the package remembers the current state of the calculation independent of the state of `ProbeScan`. That means, in practice, you can start the calculation by calling `ProbeScan`. Then, after a while, one can abort the procedure in Mathematica (e.g. via the key combination `[Alt] + [.]`) and later resume it with the same call `ProbeScan`.
 
 Of course, this immediately raises the question, how to start a completely new calculation. To this purpose, one can use the method `ProbeReset`, or just reinitialize the whole package with [`ProbeInit`](ProbeInit).
 
