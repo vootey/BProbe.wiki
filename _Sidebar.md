@@ -11,6 +11,6 @@
 
 ***
 
-[`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue) ([args](ProbeGetMinEigenvalue#arguments), [ex](ProbeGetMinEigenvalue#example))
+[`ProbeGetMinEi...`](ProbeGetMinEigenvalue) ([args](ProbeGetMinEigenvalue#arguments), [ex](ProbeGetMinEigenvalue#example))
 <br>[`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([args](ProbeGetEigenvalues#arguments), [ex](ProbeGetEigenvalues#example))
 <br>[`ProbeGetState`](ProbeGetState) ([args](ProbeGetState#arguments), [ex](ProbeGetState#example))
