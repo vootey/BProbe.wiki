@@ -5,7 +5,7 @@
 
 # Installation & Getting Started
 
-How to install and use this package is described in [Installation & Getting-Started](../Installation-&-Getting-Started).
+How to install and use this package is described in [Installation & Getting-Started](Installation-&-Getting-Started).
 
 
 # How to use this package
@@ -13,7 +13,7 @@ How to install and use this package is described in [Installation & Getting-Star
 The methods constituting this package can be divided into three categories:
 
 * Initialization
-	* [`ProbeInit`](../ProbeInit)
+	* [`ProbeInit`](ProbeInit)
 * Scanning
 	* `ProbeScan`
 	* `ProbeReset`
