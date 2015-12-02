@@ -2,7 +2,7 @@ Since `BProbe` is a [Wolfram Mathematica](https://www.wolfram.com/mathematica/) 
 
 Note that this package was developed using Mathematica version 10.0 and is not tested thoroughly for previous versions. It is therefore highly recommended to use this package with Mathematica version 10.0 or higher.
 
-Due to performance improvements of specific functions in Mathematica 10.0 which are used by `BProbe`, a significant performance drop is expected when using the package with previous versions of Mathematica. Moreover, the behavior of [`Monitor[]`](https://reference.wolfram.com/language/ref/Monitor.html) seems to have changed which results in meaningless status output. Nevertheless, the main functions seem to "work" at least for Mathematica version 9.0.
+Due to performance improvements of specific functions in Mathematica 10.0 which are used by `BProbe`, a significant performance drop is expected when using the package with previous versions of Mathematica. Moreover, the behavior of the function [`Monitor`](https://reference.wolfram.com/language/ref/Monitor.html) seems to have changed which results in meaningless status output. Nevertheless, the main functions seem to "work" at least for Mathematica version 9.0.
 
 
 # Automatic Installation
