@@ -5,26 +5,33 @@
 
 # Installation & Getting Started
 
-How to install and use this package is described in [Installation & Getting-Started](https://github.com/vootey/BProbe/wiki/Installation-&-Getting-Started).
+How to install and use this package is described in [Installation & Getting-Started](../Installation-&-Getting-Started).
 
 
-# Documentation
+# How to use this package
 
 The methods constituting this package can be divided into three categories:
 
 * Initialization
-	* `ProbeInit[]`
+	* [`ProbeInit`](../ProbeInit)
 * Scanning
-	* `ProbeScan[]`
-	* `ProbeReset[]`
-	* `ProbeGetPointList[]`
+	* `ProbeScan`
+	* `ProbeReset`
+	* `ProbeGetPointList`
 * Helper functions
-	* `ProbeGetMinEigenvalue[]`
-	* `ProbeGetEigenvalues[]`
-	* `ProbeGetState[]`
+	* `ProbeGetMinEigenvalue`
+	* `ProbeGetEigenvalues`
+	* `ProbeGetState`
 
-The method `ProbeScan[]` is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method `ProbeGetPointList[]`.
+The method `ProbeScan` is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method `ProbeGetPointList`.
 
-The methods `ProbeGetMinEigenvalue[]`, `ProbeGetEigenvalues[]` and `ProbeGetState[]` are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
+The methods `ProbeGetMinEigenvalue`, `ProbeGetEigenvalues` and `ProbeGetState` are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
-Before the above mentioned methods can be used, the package has to be initialized by calling the method `ProbeInit[]`.
+Before the above mentioned methods can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
+
+For a detailed description of the methods please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#Examples)-section.
+
+
+# Examples
+
+TODO
