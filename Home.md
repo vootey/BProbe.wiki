@@ -15,17 +15,17 @@ The methods constituting this package can be divided into three categories:
 * Initialization
 	* [`ProbeInit`](ProbeInit) ([arguments](ProbeInit#arguments), [options](ProbeInit#options), [example](ProbeInit#example))
 * Scanning
-	* `ProbeScan`
-	* `ProbeReset`
-	* `ProbeGetPointList`
+	* [`ProbeScan`](ProbeScan) ([arguments](ProbeScan#arguments), [options](ProbeScan#options), [example](ProbeScan#example))
+	* [`ProbeReset`](ProbeReset) ([options](ProbeReset#options))
+	* [`ProbeGetPointList`](ProbeGetPointList) ([options](ProbeGetPointList#options), [example](ProbeGetPointList#example))
 * Helper functions
-	* `ProbeGetMinEigenvalue`
-	* `ProbeGetEigenvalues`
-	* `ProbeGetState`
+	* [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue) ([arguments](ProbeGetMinEigenvalue#arguments), [example](ProbeGetMinEigenvalue#example))
+	* [`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([arguments](ProbeGetEigenvalues#arguments), [example](ProbeGetEigenvalues#example))
+	* [`ProbeGetState`](ProbeGetState) ([arguments](ProbeGetState#arguments), [example](ProbeGetState#example))
 
-The method `ProbeScan` is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method `ProbeGetPointList`.
+The method [`ProbeScan`](ProbeScan) is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method [`ProbeGetPointList`](ProbeGetPointList).
 
-The methods `ProbeGetMinEigenvalue`, `ProbeGetEigenvalues` and `ProbeGetState` are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
+The methods [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue), [`ProbeGetEigenvalues`](ProbeGetEigenvalues) and [`ProbeGetState`](ProbeGetState) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
 Before the above mentioned methods can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
 
