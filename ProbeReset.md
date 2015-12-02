@@ -1,4 +1,4 @@
-`ProbeReset` resets the package in a way, so that the [`ProbeScan`](ProbeScan) starts a completely new calculation. After the initialization of the package with [`ProbeInit`](ProbeInit], a call of `ProbeReset` is not necessary.
+`ProbeReset` resets the package in a way, so that the [`ProbeScan`](ProbeScan) starts a completely new calculation. After the initialization of the package with [`ProbeInit`](ProbeInit), a call of `ProbeReset` is not necessary.
 
 Additionally it is possible to set a new starting point via [StartingPoint](#options).
 
