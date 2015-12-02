@@ -29,7 +29,7 @@ The methods `ProbeGetMinEigenvalue`, `ProbeGetEigenvalues` and `ProbeGetState` a
 
 Before the above mentioned methods can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
 
-For a detailed description of the methods please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#Examples)-section.
+For a detailed description of the methods please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#examples)-section.
 
 
 # Examples
