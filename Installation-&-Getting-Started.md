@@ -1,17 +1,17 @@
 Note that this package was developed using Mathematica version 10.0 and is not tested thoroughly for previous versions. It is therefore highly recommended to use this package with Mathematica version 10.0 or higher.
 
-Due to performance improvements of specific functions in Mathematica 10.0 which are used by `BProbe[]`, a significant performance drop is expected when using the package with previous versions of Mathematica. Moreover, the behavior of `Monitor[]` seems to have changed which results in meaningless status output. Nevertheless, the main functions seem to "work" at least for Mathematica version 9.0.
+Due to performance improvements of specific functions in Mathematica 10.0 which are used by `BProbe`, a significant performance drop is expected when using the package with previous versions of Mathematica. Moreover, the behavior of `Monitor[]` seems to have changed which results in meaningless status output. Nevertheless, the main functions seem to "work" at least for Mathematica version 9.0.
 
 
 ### Automatic Installation
 
-Todo
+TODO
 
 
 ### Manual Installation
 
 For a manual installation of the package, download the latest BProbe tarball from [here](https://github.com/vootey/BProbe/releases/latest) and extract it into Mathematica’s application folder (which can be found by evaluating
-```
+```Mathematica
 FileNameJoin[{$UserBaseDirectory, "Applications"}]
 ```
 within a Mathematica notebook).
@@ -20,16 +20,16 @@ within a Mathematica notebook).
 ### Loading the package
 
 You can check whether the installation was successful by trying to load the package via the Mathematica command:
-```
-<< BProbe‘
+```Mathematica
+<< BProbe`
 ```
 If no error message is produced, it can be assumed that the package loaded correctly and the
 installation was successful.
 
 
 ### Deinstallation
-For a full deinstallation of the package, just delete the folder given by the Mathematica command
-```
-FileNameJoin[{$UserBaseDirectory, "Applications", "BProbe"}].
+For a full deinstallation of the package, just delete the folder given by the Mathematica command:
+```Mathematica
+FileNameJoin[{$UserBaseDirectory, "Applications", "BProbe"}]
 ```
 For example on Linux machines `~/.Mathematica/Applications/BProbe`.
