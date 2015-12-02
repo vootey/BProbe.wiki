@@ -1,15 +1,17 @@
-### Quickreference
+### [Overview](Home)
 
-
-[`ProbeInit`](ProbeInit) ([args](ProbeInit#arguments), [opts](ProbeInit#options), [ex](ProbeInit#example))
+### [Installation & Getting Started](Installation-&-Getting-Started)
 
 ***
+
+
+### Quickreference
+
+[`ProbeInit`](ProbeInit) ([args](ProbeInit#arguments), [opts](ProbeInit#options), [ex](ProbeInit#example))
 
 [`ProbeScan`](ProbeScan) ([args](ProbeScan#arguments), [opts](ProbeScan#options), [ex](ProbeScan#example))
 <br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
 <br>[`ProbeGetPointList`](ProbeGetPointList) ([opts](ProbeGetPointList#options), [ex](ProbeGetPointList#example))
-
-***
 
 [`ProbeGetMinEi...`](ProbeGetMinEigenvalue) ([args](ProbeGetMinEigenvalue#arguments), [ex](ProbeGetMinEigenvalue#example))
 <br>[`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([args](ProbeGetEigenvalues#arguments), [ex](ProbeGetEigenvalues#example))
