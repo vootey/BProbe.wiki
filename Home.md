@@ -1,5 +1,30 @@
-### What is `BProbe`?
+# What is `BProbe`?
 
 `BProbe` is a Wolfram Alpha Mathematica package. It is the implementation of an algorithm which rasterizes the semi-classical limit of a fuzzy brane described by a set of matrices. The underlying theory is not described in this document, and for a comprehensive treatment is referred to TODO-paper.
 
-How to install and use this package is described in [sec:Installation-&-Getting]. A detailed reference of all available methods is given in [sec:Reference]. In [sec:Examples] some important examples are presented. The purpose of these examples is twofold: First, it should deepen the reader's understanding on how this package works and show her how to use this package. Second, it should convince the reader, that this package might be a useful tool which actually can produce usable data.
+
+# Installation & Getting Started
+
+How to install and use this package is described in [Installation & Getting-Started](https://github.com/vootey/BProbe/wiki/Installation-&-Getting-Started).
+
+
+# Documentation
+
+The methods constituting this package can be divided into three categories:
+
+* Initialization
+	* `ProbeInit[]`
+* Scanning
+	* `ProbeScan[]`
+	* `ProbeReset[]`
+	* `ProbeGetPointList[]`
+* Helper functions
+	* `ProbeGetMinEigenvalue[]`
+	* `ProbeGetEigenvalues[]`
+	* `ProbeGetState[]`
+
+The method `ProbeScan[]` is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method `ProbeGetPointList[]`.
+
+The methods `ProbeGetMinEigenvalue[]`, `ProbeGetEigenvalues[]` and `ProbeGetState[]` are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
+
+Before the above mentioned methods can be used, the package has to be initialized by calling the method `ProbeInit[]`.
