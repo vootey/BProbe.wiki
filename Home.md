@@ -1,14 +1,14 @@
-# What is `BProbe`?
+## What is `BProbe`?
 
 `BProbe` is a [Wolfram Mathematica](https://www.wolfram.com/mathematica/) package. It is the implementation of an algorithm which rasterizes the semi-classical limit of a fuzzy brane described by a set of matrices. The underlying theory is not described in this document, and for a comprehensive treatment is referred to TODO-paper.
 
 
-# Installation & Getting Started
+## Installation & Getting Started
 
 How to install and use this package is described in [Installation & Getting-Started](Installation-&-Getting-Started).
 
 
-# How to use this package
+## How to use this package
 
 The methods constituting this package can be divided into three categories:
 
@@ -32,6 +32,6 @@ Before the above mentioned methods can be used, the package has to be initialize
 For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#examples)-section.
 
 
-# Examples
+## Examples
 
 TODO
