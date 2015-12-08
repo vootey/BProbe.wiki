@@ -7,12 +7,15 @@ Due to performance improvements of specific functions in Mathematica 10.0 which 
 
 ## Automatic Installation
 
-TODO
+The fastest way to install this package is by just copying the following command into a local Mathematica notebook and evaluate it:
+```Mathematica
+Import["https://raw.githubusercontent.com/vootey/BProbe/master/Install/BootstrapInstall.m"];
+```
 
 
 ## Manual Installation
 
-For a manual installation of the package, download the latest BProbe tarball from [here](https://github.com/vootey/BProbe/releases/latest) and extract it into Mathematica’s application folder (which can be found by evaluating
+If you do not trust the automatic installer script, you can opt for a manual installation of the package. To this end download the latest BProbe tarball from [here](https://github.com/vootey/BProbe/releases/latest) and extract it into Mathematica’s application folder (which can be found by evaluating
 ```Mathematica
 FileNameJoin[{$UserBaseDirectory, "Applications"}]
 ```
