@@ -33,8 +33,8 @@ Arguments | Description
 
 Options | Description | Example
 :------:|:------------|:--------
-`MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface". In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant.<br>The default value is `False`. | `MinimalSurface->True`
-`MaxFunctionValue` | If this value is set, the procedure only collects points whose function value is below this number. The default value is ∞. | `MaxFunctionValue->2.1`
+`MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant.<br>The default value is `False`. | `MinimalSurface->True`
+`MaxFunctionValue` | If this value is set, the procedure only collects points whose displacement energy is below this number. The default value is ∞. | `MaxFunctionValue->2.1`
 `MaxEVRatio` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The ratio λ/Λ of the largest "small" eigenvalue λ and the smallest "large" eigenvalue Λ quantifies the quality of the hierarchy. The maximal allowed ratio for collected points can be set with this option.<br>The default value is ∞. | `MaxEVRatio->0.01`
 `MaxGradient` | Also, the rasterizing procedure breaks down if the magnitude of the gradient at a point gets too big compared to the "large" eigenvalues of the Hesse matrix. This option allows to set the maximal allowed magnitude of the gradient.<br>The default value is ∞. | `MaxGradient->0.3`
 `LogFile` | All steps in the procedure can be logged into a log file. Admittedly, there is a lot of room for improvements concerning readability of the log, especially if the log content grows. But it seems useful at least when examining the first few steps of the procedure. However, the logging infrastructure is in place and can easily be modified/expanded. | `LogFile->'~/log/example.log'`
