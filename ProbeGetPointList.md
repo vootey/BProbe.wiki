@@ -17,6 +17,6 @@ ProbeScan[2, 0.1, MinimalSurface->True];
 (* save the already calculated list of points into the variable pl *)
 pl = ProbeGetPointList[];
 
-(* print out the first point in the list pl *)
-Print[ pl[[1]] ];
+(* Create a 3D Plot consisting of the calculated points *)
+ListPointPlot3D[pl, BoxRatios -> Automatic]
 ```
