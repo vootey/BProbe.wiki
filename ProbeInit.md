@@ -6,7 +6,7 @@ The method `ProbeInit` expects a list of d matrices as argument. These matrices 
 
 * Additionally, it calculates the gradient and eigenvalues of the Hesse matrix at the starting point and prints it for inspection.
 
-**Note that calling the method `ProbeInit` is absolutely required before other methods of this package can be used!**
+**Note that calling the method `ProbeInit` is absolutely required before methods of this package with the prefix `Probe` can be used!**
 
 
 
