@@ -22,12 +22,16 @@ The methods constituting this package can be divided into three categories:
 	* [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue) ([arguments](ProbeGetMinEigenvalue#arguments), [example](ProbeGetMinEigenvalue#example))
 	* [`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([arguments](ProbeGetEigenvalues#arguments), [example](ProbeGetEigenvalues#example))
 	* [`ProbeGetState`](ProbeGetState) ([arguments](ProbeGetState#arguments), [example](ProbeGetState#example))
+	* [`MatrixRepSU2`](MatrixRepSU2) ([arguments](MatrixRepSU2#arguments), [example](MatrixRepSU2#example))
+	* [`MatrixRepSU3`](MatrixRepSU3) ([arguments](MatrixRepSU3#arguments), [example](MatrixRepSU3#example))
 
 The method [`ProbeScan`](ProbeScan) is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method [`ProbeGetPointList`](ProbeGetPointList).
 
 The methods [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue), [`ProbeGetEigenvalues`](ProbeGetEigenvalues) and [`ProbeGetState`](ProbeGetState) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
-Before the above mentioned methods can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
+Before the methods with the `Probe` prefix can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
+
+In addition, this package provides matrix representations of SU(2) and SU(3) through the methods [`MatrixRepSU2`](MatrixRepSU2) and [`MatrixRepSU3`](MatrixRepSU3) for convenience, since they exhibit a class of more or less well known fuzzy branes.
 
 For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#examples)-section.
 
