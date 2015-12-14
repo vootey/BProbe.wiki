@@ -17,5 +17,5 @@
 <br>[`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([args](ProbeGetEigenvalues#arguments), [ex](ProbeGetEigenvalues#example))
 <br>[`ProbeGetState`](ProbeGetState) ([args](ProbeGetState#arguments), [ex](ProbeGetState#example))
 
-[`MatrixRepSU2`](MatrixRepSU2) ([arguments](MatrixRepSU2#arguments), [example](MatrixRepSU2#example))
-<br>[`MatrixRepSU3`](MatrixRepSU3) ([arguments](MatrixRepSU3#arguments), [example](MatrixRepSU3#example))
+[`MatrixRepSU2`](MatrixRepSU2) ([args](MatrixRepSU2#arguments), [ex](MatrixRepSU2#example))
+<br>[`MatrixRepSU3`](MatrixRepSU3) ([args](MatrixRepSU3#arguments), [ex](MatrixRepSU3#example))
