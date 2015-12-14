@@ -20,8 +20,11 @@ Argument | Description
 (* the following returns a list of Pauli matrices *)
 MatrixRepSU2[2]
 
-(* the following returns a list of 4x4 matrices *)
-MatrixRepSU2[4]
+(* create a list of 4x4 matrices *)
+t = MatrixRepSU2[4];
+
+(* you can for example directly in conjunction with ProbeInit *)
+ProbeInit[t];
 ```
 
 [`List`]: https://reference.wolfram.com/language/ref/List.html
