@@ -31,14 +31,14 @@ Arguments | Description
 
 `ProbeScan` admits the following options:
 
-Options | Description | Example
-:------:|:------------|:--------
-`ReplacePoints` | The scanning algorithm replaces each new point by its corresponding location expectation value in each step. In some cases, this improves the quality signifiantly. If this is switched on, in a lot of cases, the next four options are not needed to produce a reasonable result.<br>The default value is `True`. | `ReplacePoints->False`
-`MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant. Note, however, that this comes with a significant performance loss.<br>The default value is `False`. | `MinimalSurface->True`
-`MaxDisplacementEnergy` | If this value is set, the procedure only collects points whose displacement energy is below this number. The default value is ∞. | `MaxFunctionValue->2.1`
-`MaxEVRatio` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The ratio λ/Λ of the largest "small" eigenvalue λ and the smallest "large" eigenvalue Λ quantifies the quality of the hierarchy. The maximal allowed ratio for collected points can be set with this option.<br>The default value is ∞. | `MaxEVRatio->0.01`
-`MaxGradient` | Also, the rasterizing procedure breaks down if the magnitude of the gradient at a point gets too big compared to the "large" eigenvalues of the Hesse matrix. This option allows to set the maximal allowed magnitude of the gradient.<br>The default value is ∞. | `MaxGradient->0.3`
-`LogFile` | All steps in the procedure can be logged into a log file. Admittedly, there is a lot of room for improvements concerning readability of the log, especially if the log content grows. But it seems useful at least when examining the first few steps of the procedure. However, the logging infrastructure is in place and can easily be modified/expanded. | `LogFile->'~/log/example.log'`
+Options | Description
+:------:|:------------
+`ReplacePoints` | The scanning algorithm replaces each new point by its corresponding location expectation value in each step. In some cases, this improves the quality signifiantly. If this is switched on, in a lot of cases, the next four options are not needed to produce a reasonable result.<br>The default value is `True`.<br>**Example:** `ReplacePoints->False`
+`MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant. Note, however, that this comes with a significant performance loss.<br>The default value is `False`.<br>**Example:** `MinimalSurface->True`
+`MaxDisplacementEnergy` | If this value is set, the procedure only collects points whose displacement energy is below this number. The default value is ∞.<br>**Example:** `MaxFunctionValue->2.1`
+`MaxEVRatio` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The ratio λ/Λ of the largest "small" eigenvalue λ and the smallest "large" eigenvalue Λ quantifies the quality of the hierarchy. The maximal allowed ratio for collected points can be set with this option.<br>The default value is ∞.<br>**Example:** `MaxEVRatio->0.01`
+`MaxGradient` | Also, the rasterizing procedure breaks down if the magnitude of the gradient at a point gets too big compared to the "large" eigenvalues of the Hesse matrix. This option allows to set the maximal allowed magnitude of the gradient.<br>The default value is ∞.<br>**Example:** `MaxGradient->0.3`
+`LogFile` | All steps in the procedure can be logged into a log file. Admittedly, there is a lot of room for improvements concerning readability of the log, especially if the log content grows. But it seems useful at least when examining the first few steps of the procedure. However, the logging infrastructure is in place and can easily be modified/expanded.<br>**Example:** `LogFile->'~/log/example.log'`
 
 
 #### A word on the options `MaxFunctionValue`, `MaxEVRatio` and `MaxGradient`
