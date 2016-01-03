@@ -1,10 +1,10 @@
-`ProbeGetEigenvalues` is similar to [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue). The difference is, it does not only return the minimal eigenvalue, but all eigenvalues of the (Laplace-/Dirac-) operator in question.
+`ProbeGetEnergies` is similar to [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue). The difference is, it does not only return the minimal eigenvalue, but all eigenvalues of the (Laplace-/Dirac-) operator in question.
 
 This method admits no options.
 
 ### Arguments
 
-`ProbeGetEigenvalues` has the following (non-optional) arguments:
+`ProbeGetEnergies` has the following (non-optional) arguments:
 
 Argument | Description
 :-------:|:-----------
@@ -21,5 +21,5 @@ ProbeInit[t];
 
 (* prints out the eigenvalues of the (Laplace-/Dirac-) operator *)
 (* in question at the point {1,0,0} *)
-Print[ ProbeGetEigenvalues[{1,0,0}] ];
+Print[ ProbeGetEnergies[{1,0,0}] ];
 ```

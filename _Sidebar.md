@@ -14,7 +14,7 @@
 <br>[`ProbeGetPointList`](ProbeGetPointList) ([opts](ProbeGetPointList#options), [ex](ProbeGetPointList#example))
 
 [`ProbeGetMinEi...`](ProbeGetMinEigenvalue) ([args](ProbeGetMinEigenvalue#arguments), [ex](ProbeGetMinEigenvalue#example))
-<br>[`ProbeGetEigenvalues`](ProbeGetEigenvalues) ([args](ProbeGetEigenvalues#arguments), [ex](ProbeGetEigenvalues#example))
+<br>[`ProbeGetEnergies`](ProbeGetEnergies) ([args](ProbeGetEnergies#arguments), [ex](ProbeGetEnergies#example))
 <br>[`ProbeGetState`](ProbeGetState) ([args](ProbeGetState#arguments), [ex](ProbeGetState#example))
 
 [`MatrixRepSU2`](MatrixRepSU2) ([args](MatrixRepSU2#arguments), [ex](MatrixRepSU2#example))
