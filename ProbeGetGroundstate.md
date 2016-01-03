@@ -1,4 +1,4 @@
-`ProbeGetGroundstate` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not return the minimal eigenvalue itself, but the eigenvector corresponding to this eigenvalue. Hence this vector can be viewed as coherent state localized at the given point.
+`ProbeGetGroundstate` returns the ground state of the (Laplace-/Dirac-) probe in question. Hence this vector can be viewed as quasi coherent state localized at the given point.
 
 This method admits no options.
 
@@ -20,11 +20,7 @@ Argument | Description
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
-ProbeScan[2, 0.1, MinimalSurface->True];
-
-pl = ProbeGetPointList[]; (* fetch calculated points into pl *)
-
-(* retrieve all coherent states corresponding to the calculated *)
-(* rasterized manifold given by a list of points *)
-cstates = ProbeGetGroundstate[#]& /@ pl;
+(* retrieve the quasi-coherent state corresponding to the *)
+(* point (1,0,0) *)
+gstate = ProbeGetGroundstate[ {1,0,0} ];
 ```
