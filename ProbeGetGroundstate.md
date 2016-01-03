@@ -1,4 +1,4 @@
-`ProbeGetState` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not return the minimal eigenvalue itself, but the eigenvector corresponding to this eigenvalue. Hence this vector can be viewed as coherent state localized at the given point.
+`ProbeGetGroundstate` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not return the minimal eigenvalue itself, but the eigenvector corresponding to this eigenvalue. Hence this vector can be viewed as coherent state localized at the given point.
 
 This method admits no options.
 
@@ -26,5 +26,5 @@ pl = ProbeGetPointList[]; (* fetch calculated points into pl *)
 
 (* retrieve all coherent states corresponding to the calculated *)
 (* rasterized manifold given by a list of points *)
-cstates = ProbeGetState[#]& /@ pl;
+cstates = ProbeGetGroundstate[#]& /@ pl;
 ```

@@ -21,13 +21,13 @@ The methods constituting this package can be divided into three categories:
 * Helper functions
 	* [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy) ([arguments](ProbeGetGroundstateEnergy#arguments), [example](ProbeGetGroundstateEnergy#example))
 	* [`ProbeGetEnergies`](ProbeGetEnergies) ([arguments](ProbeGetEnergies#arguments), [example](ProbeGetEnergies#example))
-	* [`ProbeGetState`](ProbeGetState) ([arguments](ProbeGetState#arguments), [example](ProbeGetState#example))
+	* [`ProbeGetGroundstate`](ProbeGetGroundstate) ([arguments](ProbeGetGroundstate#arguments), [example](ProbeGetGroundstate#example))
 	* [`MatrixRepSU2`](MatrixRepSU2) ([arguments](MatrixRepSU2#arguments), [example](MatrixRepSU2#example))
 	* [`MatrixRepSU3`](MatrixRepSU3) ([arguments](MatrixRepSU3#arguments), [example](MatrixRepSU3#example))
 
 The method [`ProbeScan`](ProbeScan) is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the collected points can be retrieved with the method [`ProbeGetPointList`](ProbeGetPointList).
 
-The methods [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy), [`ProbeGetEnergies`](ProbeGetEnergies) and [`ProbeGetState`](ProbeGetState) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
+The methods [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy), [`ProbeGetEnergies`](ProbeGetEnergies) and [`ProbeGetGroundstate`](ProbeGetGroundstate) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
 Before the methods with the `Probe` prefix can be used, the package has to be initialized by calling the method [`ProbeInit`](ProbeInit).
 

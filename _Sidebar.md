@@ -15,7 +15,7 @@
 
 [`ProbeGetMinEi...`](ProbeGetGroundstateEnergy) ([args](ProbeGetGroundstateEnergy#arguments), [ex](ProbeGetGroundstateEnergy#example))
 <br>[`ProbeGetEnergies`](ProbeGetEnergies) ([args](ProbeGetEnergies#arguments), [ex](ProbeGetEnergies#example))
-<br>[`ProbeGetState`](ProbeGetState) ([args](ProbeGetState#arguments), [ex](ProbeGetState#example))
+<br>[`ProbeGetGroundstate`](ProbeGetGroundstate) ([args](ProbeGetGroundstate#arguments), [ex](ProbeGetGroundstate#example))
 
 [`MatrixRepSU2`](MatrixRepSU2) ([args](MatrixRepSU2#arguments), [ex](MatrixRepSU2#example))
 <br>[`MatrixRepSU3`](MatrixRepSU3) ([args](MatrixRepSU3#arguments), [ex](MatrixRepSU3#example))
