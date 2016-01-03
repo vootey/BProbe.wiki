@@ -1,4 +1,4 @@
-`ProbeGetGroundstateEnergy` returns the smallest eigenvalue (with respect to the modulus) of the (Laplace-/Dirac-) operator in question for a given point p in ![](http://mathurl.com/jswxa39.png) (as argument). 
+`ProbeGetGroundstateEnergy` returns the ground state energy of the (Laplace-/Dirac-) probe in question for a given point p in ![](http://mathurl.com/jswxa39.png) (as argument). 
 
 This method admits no options.
 
