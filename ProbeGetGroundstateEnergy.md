@@ -1,11 +1,11 @@
-`ProbeGetMinEigenvalue` returns the smallest eigenvalue (with respect to the modulus) of the (Laplace-/Dirac-) operator in question for a given point p in ![](http://mathurl.com/jswxa39.png) (as argument). 
+`ProbeGetGroundstateEnergy` returns the smallest eigenvalue (with respect to the modulus) of the (Laplace-/Dirac-) operator in question for a given point p in ![](http://mathurl.com/jswxa39.png) (as argument). 
 
 This method admits no options.
 
 
 ### Arguments
 
-`ProbeGetMinEigenvalue` has the following (non-optional) arguments:
+`ProbeGetGroundstateEnergy` has the following (non-optional) arguments:
 
 Argument | Description
 :-------:|:-----------
@@ -22,5 +22,5 @@ ProbeInit[t];
 
 (* prints out smallest eigenvalue of the (Laplace-/Dirac-) operator *)
 (* in question at the point {1,0,0} *)
-Print[ ProbeGetMinEigenvalue[{1,0,0}] ];
+Print[ ProbeGetGroundstateEnergy[{1,0,0}] ];
 ```
