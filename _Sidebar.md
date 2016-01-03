@@ -13,7 +13,7 @@
 <br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
 <br>[`ProbeGetPointList`](ProbeGetPointList) ([opts](ProbeGetPointList#options), [ex](ProbeGetPointList#example))
 
-[`ProbeGetMinEi...`](ProbeGetMinEigenvalue) ([args](ProbeGetMinEigenvalue#arguments), [ex](ProbeGetMinEigenvalue#example))
+[`ProbeGetMinEi...`](ProbeGetGroundstateEnergy) ([args](ProbeGetGroundstateEnergy#arguments), [ex](ProbeGetGroundstateEnergy#example))
 <br>[`ProbeGetEnergies`](ProbeGetEnergies) ([args](ProbeGetEnergies#arguments), [ex](ProbeGetEnergies#example))
 <br>[`ProbeGetState`](ProbeGetState) ([args](ProbeGetState#arguments), [ex](ProbeGetState#example))
 

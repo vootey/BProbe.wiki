@@ -1,11 +1,11 @@
-`ProbeGetState` is similar to [`ProbeGetMinEigenvalue`](ProbeGetMinEigenvalue). The difference is, it does not return the minimal eigenvalue itself, but the eigenvector corresponding to this eigenvalue. Hence this vector can be viewed as coherent state localized at the given point.
+`ProbeGetState` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not return the minimal eigenvalue itself, but the eigenvector corresponding to this eigenvalue. Hence this vector can be viewed as coherent state localized at the given point.
 
 This method admits no options.
 
 
 ### Arguments
 
-`ProbeGetMinEigenvalue` has the following (non-optional) arguments:
+`ProbeGetGroundstateEnergy` has the following (non-optional) arguments:
 
 Argument | Description
 :-------:|:-----------
