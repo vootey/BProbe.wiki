@@ -20,15 +20,15 @@ Options | Description
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
-Print[ ProbeGetPointList[] ]; (* the result is an empty list *)
+Print[ ProbeGetPoints[] ]; (* the result is an empty list *)
 
 (* do the calculations *)
 ProbeScan[0.1, 2, MinimalSurface->True];
 
-Print[ ProbeGetPointList[] ]; (* the result is a list consisting of a lot of points *)
+Print[ ProbeGetPoints[] ]; (* the result is a list consisting of a lot of points *)
 
 (* reset the calculation status *)
 ProbeReset[];
 
-Print[ ProbeGetPointList[] ]; (* the result is an empty list again *)
+Print[ ProbeGetPoints[] ]; (* the result is an empty list again *)
 ```

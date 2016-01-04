@@ -61,6 +61,6 @@ The first three calls are familiar from our first [example](ProbeInit#example).
 The last call takes a few seconds while it calculates a point cloud corresponding to the semi-classical
 limit of the fuzzy brane defined by the 3 Pauli matrices.
 
-See [ProbeGetPointList](ProbeGetPointList) for information on how to retrieve this point cloud.
+See [ProbeGetPoints](ProbeGetPoints) for information on how to retrieve this point cloud.
 
 The result will be an approximation to the unit sphere embedded in R^3.
