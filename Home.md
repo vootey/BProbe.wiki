@@ -22,6 +22,8 @@ The methods constituting this package can be divided into three categories:
 	* [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy) ([arguments](ProbeGetGroundstateEnergy#arguments), [example](ProbeGetGroundstateEnergy#example))
 	* [`ProbeGetEnergies`](ProbeGetEnergies) ([arguments](ProbeGetEnergies#arguments), [example](ProbeGetEnergies#example))
 	* [`ProbeGetGroundstate`](ProbeGetGroundstate) ([arguments](ProbeGetGroundstate#arguments), [example](ProbeGetGroundstate#example))
+	* [`ProbeGetGroundstates`](ProbeGetGroundstates) ([arguments](ProbeGetGroundstates#arguments), [example](ProbeGetGroundstates#example))
+	* [`ProbeGetExpectedLocation`](ProbeGetExpectedLocation) ([arguments](ProbeGetExpectedLocation#arguments), [example](ProbeGetExpectedLocation#example))
 	* [`MatrixRepSU2`](MatrixRepSU2) ([arguments](MatrixRepSU2#arguments), [example](MatrixRepSU2#example))
 	* [`MatrixRepSU3`](MatrixRepSU3) ([arguments](MatrixRepSU3#arguments), [example](MatrixRepSU3#example))
 
