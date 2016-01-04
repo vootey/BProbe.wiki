@@ -10,11 +10,13 @@ To resolve this issue, the package remembers the current state of the calculatio
 
 Of course, this immediately raises the question, how to start a completely new calculation. To this purpose, one can use the method [`ProbeReset`], or just reinitialize the whole package with [`ProbeInit`].
 
-During the calculation, its progress is indicated by the Mathematica-[`Monitor`] function. It shows you
+During the calculation, its progress is indicated by the Mathematica-[`Monitor`] function. It can show you
 * the number of already gathered points,
 * the number of points which are in the queue for processing,
 * the number of rejected points (due to [options](#options)).
-
+* the largest 'small' eigenvalue emerging during the calculation,
+* the largest energy-gradient emerging during the calculation,
+* the largest energy value emerging during the calculation.
 
 ### Arguments
 
@@ -22,7 +24,6 @@ During the calculation, its progress is indicated by the Mathematica-[`Monitor`]
 
 Arguments | Description
 :--------:|:------------
-`dimension`| The dimension of the semi-classical limit as manifold. This number has to be decided on the given hierarchy of eigenvalues of the Hesse matrix at the starting point. The number of "small" eigenvalues corresponds to the dimension. In principle, one could try to automatically select the dimension by quantifying the hierarchy. However, this is not implemented for now. Of course, the argument has to be an integer.
 `stepsize`| The step size is a number which directly influences the resolution of the rasterized manifold. On the one hand, it has to be sufficiently small to get a "good" approximation to the semi-classical limit as manifold. On the other hand, it has to be large enough to be computationally manageable.<br>[The computational effort grows with (1/s)^n where s is the step size and n the dimension of the manifold.]
 
 
@@ -33,12 +34,15 @@ Arguments | Description
 
 Options | Description
 :------:|:------------
-`ReplacePoints` | The scanning algorithm replaces each new point by its corresponding location expectation value in each step. In some cases, this improves the quality signifiantly. If this is switched on, in a lot of cases, the next four options are not needed to produce a reasonable result.<br>**Default:** `True`<br>**Example:** `ReplacePoints->False`
+`Dimension` | The dimension of the semi-classical limit as manifold. This number has to be decided on the given hierarchy of eigenvalues of the Hesse matrix at the starting point. The number of "small" eigenvalues corresponds to the dimension. If the default guess of [`ProbeInit`] was not satisfactory, you can choose to override this guess with this option.<br>**Example:** `Dimension->2`
+`ReplacePoints` | The scanning algorithm replaces each new point by its corresponding location expectation value in each step. In some cases, this improves the quality significantly. If this is switched on, in a lot of cases, the next four options are not needed to produce a reasonable result.<br>**Default:** `True`<br>**Example:** `ReplacePoints->False`
 `MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant. Note, however, that this comes with a significant performance loss.<br>**Default:** `False`<br>**Example:** `MinimalSurface->True`
-`MaxDisplacementEnergy` | If this value is set, the procedure only collects points whose displacement energy is below this number.<br>**Default:** ∞<br>**Example:** `MaxFunctionValue->2.1`
-`MaxEVRatio` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The ratio λ/Λ of the largest "small" eigenvalue λ and the smallest "large" eigenvalue Λ quantifies the quality of the hierarchy. The maximal allowed ratio for collected points can be set with this option.<br>**Default:** ∞<br>**Example:** `MaxEVRatio->0.01`
+`MaxEnergy` | If this value is set, the procedure only collects points whose displacement energy is below this number.<br>**Default:** ∞<br>**Example:** `MaxFunctionValue->2.1`
+`MaxEV` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The largest allowed "small" eigenvalue for collected points can be set with this option.<br>**Default:** ∞<br>**Example:** `MaxEVRatio->0.01`
 `MaxGradient` | Also, the rasterizing procedure breaks down if the magnitude of the gradient at a point gets too big compared to the "large" eigenvalues of the Hesse matrix. This option allows to set the maximal allowed magnitude of the gradient.<br>**Default:** ∞<br>**Example:** `MaxGradient->0.3`
-`LogFile` | All steps in the procedure can be logged into a log file. Admittedly, there is a lot of room for improvements concerning readability of the log, especially if the log content grows. But it seems useful at least when examining the first few steps of the procedure. However, the logging infrastructure is in place and can easily be modified/expanded.<br>**Example:** `LogFile->'~/log/example.log'`
+`EnergyTracker` | Setting this option to `True` enables the status information panel to show the largest displacement energy value emerging during the calculation. The performance cost should be marginal in most cases.<br>**Default:** `False`<br>**Example:** `EnergyTracker->True`
+`EVTracker` | Setting this option to `True` enables the status information panel to show the largest "small" eigenvalue emerging during the calculation. The performance cost should be marginal in most cases.<br>**Default:** `False`<br>**Example:** `EVTracker->True`
+`GradientTracker`| Setting this option to `True` enables the status information panel to show the largest displacement energy gradient norm emerging during the calculation. Beware that the performance cost is not neglectible in most cases.<br>**Default:** `False`<br>**Example:** `GradientTracker->True`
 `UpdateInterval` | Sets the update interval of the status information panel in seconds. This value shouldn't be chosen too small since it could negatively influence performance. The default value should serve you well in this regard.<br>**Default:** `0.1`<br>**Example:** `UpdateInterval->0.5`
 
 #### A word on the options `MaxFunctionValue`, `MaxEVRatio` and `MaxGradient`
