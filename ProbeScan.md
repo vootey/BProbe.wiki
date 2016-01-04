@@ -45,13 +45,6 @@ Options | Description
 `GradientTracker`| Setting this option to `True` enables the status information panel to show the largest displacement energy gradient norm emerging during the calculation. Beware that the performance cost is not neglectible in most cases.<br>**Default:** `False`<br>**Example:** `GradientTracker->True`
 `UpdateInterval` | Sets the update interval of the status information panel in seconds. This value shouldn't be chosen too small since it could negatively influence performance. The default value should serve you well in this regard.<br>**Default:** `0.1`<br>**Example:** `UpdateInterval->0.5`
 
-#### A word on the options `MaxFunctionValue`, `MaxEVRatio` and `MaxGradient`
-It is clear that there really is a lot of room for improvements regarding these options. Partly, they could be
-automatized and maybe completely removed in the end. However, they were kept, because they allow the user to experiment with a given example in various ways and hence increase the flexibility of this application. Nevertheless, the user is left with the problem of fine tuning these parameters to get the best possible approximation of the semi-classical limit.
-
-These problems mostly do not exist, if the semi-classical limit is an "minimal surface". In this case, the option [`MinimalSurface`](#options) can be used.
-
-
 
 ### Example
 ```Mathematica
