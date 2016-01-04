@@ -6,6 +6,8 @@ The method `ProbeInit` expects a list of d matrices as argument. These matrices 
 
 * Additionally, it calculates the gradient and eigenvalues of the Hesse matrix at the starting point and prints it for inspection.
 
+* Last, `ProbeInit` tries to guess the correct dimension of the manifold which constitutes the semi-classical limit and prints it for inspection. This guess can be overridden by the [`ProbeScan`] option [Dimension](ProbeScan#options).
+
 **Note that calling the method `ProbeInit` is absolutely required before methods of this package with the prefix `Probe` can be used!**
 
 
@@ -47,3 +49,5 @@ ProbeInit[t, Probe->"Dirac", Subspace->{1,2}];
 
 This example loads the package, generates a list of three Pauli matrices and uses them to initialize
 the package. In this case the target space is R^3 where a two-dimensional subspace R^2 is selected.
+
+[`ProbeScan`]: ProbeScan
