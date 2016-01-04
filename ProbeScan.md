@@ -8,9 +8,9 @@ Since `ProbeScan` might need quite a lot of time to finish its calculation, it w
 
 To resolve this issue, the package remembers the current state of the calculation independent of the state of `ProbeScan`. That means, in practice, you can start the calculation by calling `ProbeScan`. Then, after a while, one can abort the procedure in Mathematica (e.g. via the key combination `[Alt] + [.]`) and later resume it with the same call `ProbeScan`.
 
-Of course, this immediately raises the question, how to start a completely new calculation. To this purpose, one can use the method `ProbeReset`, or just reinitialize the whole package with [`ProbeInit`](ProbeInit).
+Of course, this immediately raises the question, how to start a completely new calculation. To this purpose, one can use the method [`ProbeReset`], or just reinitialize the whole package with [`ProbeInit`].
 
-During the calculation, its progress is indicated by the Mathematica-[`Monitor`](https://reference.wolfram.com/language/ref/Monitor.html) function. It shows you
+During the calculation, its progress is indicated by the Mathematica-[`Monitor`] function. It shows you
 * the number of already gathered points,
 * the number of points which are in the queue for processing,
 * the number of rejected points (due to [options](#options)).
@@ -64,3 +64,8 @@ limit of the fuzzy brane defined by the 3 Pauli matrices.
 See [ProbeGetPoints](ProbeGetPoints) for information on how to retrieve this point cloud.
 
 The result will be an approximation to the unit sphere embedded in R^3.
+
+
+[`ProbeReset`]: ProbeReset
+[`ProbeInit`]: ProbeInit
+[`Monitor`]: https://reference.wolfram.com/language/ref/Monitor.html
