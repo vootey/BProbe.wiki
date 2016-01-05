@@ -4,9 +4,11 @@ The method `ProbeInit` expects a list of d matrices as argument. These matrices 
 
 * If no starting point for the rasterizing procedure is given via [options](#options), the method tries to find one for you.
 
-* Additionally, it calculates the gradient and eigenvalues of the Hesse matrix at the starting point and prints it for inspection.
+* The gradient and eigenvalues of the Hesse matrix at the starting point are calculated and printed for inspection.
 
-* Last, `ProbeInit` tries to guess the correct dimension of the manifold which constitutes the semi-classical limit and prints it for inspection. This guess can be overridden by the [`ProbeScan`] option [Dimension](ProbeScan#options).
+* `ProbeInit` tries to guess the correct dimension of the manifold which constitutes the semi-classical limit and prints it for inspection. This guess can be overridden by the [`ProbeScan`] option [Dimension](ProbeScan#options).
+
+* A guess for an appropriate step size is calculated to get a rough idea of the manifold. The user can (and should) override this guess by the [`ProbeScan`] option [StepSize](ProbeScan#options).
 
 **Note that calling the method `ProbeInit` is absolutely required before methods of this package with the prefix `Probe` can be used!**
 
