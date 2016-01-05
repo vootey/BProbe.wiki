@@ -18,15 +18,6 @@ During the calculation, its progress is indicated by the Mathematica-[`Monitor`]
 * the largest energy-gradient emerging during the calculation,
 * the largest energy value emerging during the calculation.
 
-### Arguments
-
-`ProbeScan` has the following (non-optional) argumnts:
-
-Arguments | Description
-:--------:|:------------
-`stepsize`| The step size is a number which directly influences the resolution of the rasterized manifold. On the one hand, it has to be sufficiently small to get a "good" approximation to the semi-classical limit as manifold. On the other hand, it has to be large enough to be computationally manageable.<br>[The computational effort grows with (1/s)^n where s is the step size and n the dimension of the manifold.]
-
-
 
 ### Options
 
@@ -34,6 +25,7 @@ Arguments | Description
 
 Options | Description
 :------:|:------------
+`StepSize`| The step size is a number which directly influences the resolution of the rasterized manifold. On the one hand, it has to be sufficiently small to get a "good" approximation to the semi-classical limit as manifold. On the other hand, it has to be large enough to be computationally manageable. [The computational effort grows with (1/s)^n where s is the step size and n the dimension of the manifold.] This option overrides the default guess of [`ProbeInit`].<br>**Example:** `StepSize->0.1`
 `Dimension` | The dimension of the semi-classical limit as manifold. This number has to be decided on the given hierarchy of eigenvalues of the Hesse matrix at the starting point. The number of "small" eigenvalues corresponds to the dimension. If the default guess of [`ProbeInit`] was not satisfactory, you can choose to override this guess with this option.<br>**Example:** `Dimension->2`
 `ReplacePoints` | The scanning algorithm replaces each new point by its corresponding location expectation value in each step. In some cases, this improves the quality significantly. If this is switched on, in a lot of cases, the next four options are not needed to produce a reasonable result.<br>**Default:** `True`<br>**Example:** `ReplacePoints->False`
 `MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant. Note, however, that this comes with a significant performance loss.<br>**Default:** `False`<br>**Example:** `MinimalSurface->True`
