@@ -1,4 +1,4 @@
-### [Overview](Home)
+### [Home](Home)
 
 ### [Installation & Getting Started](Installation-&-Getting-Started)
 
@@ -9,7 +9,7 @@
 
 [`ProbeInit`](ProbeInit) ([args](ProbeInit#arguments), [opts](ProbeInit#options), [ex](ProbeInit#example))
 
-[`ProbeScan`](ProbeScan) ([args](ProbeScan#arguments), [opts](ProbeScan#options), [ex](ProbeScan#example))
+[`ProbeScan`](ProbeScan) ([opts](ProbeScan#options), [ex](ProbeScan#example))
 <br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
 <br>[`ProbeGetPoints`](ProbeGetPointList) ([opts](ProbeGetPointList#options), [ex](ProbeGetPointList#example))
 
