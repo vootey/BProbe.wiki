@@ -15,7 +15,7 @@ The methods constituting this package can be divided into three categories:
 * Initialization
 	* [`ProbeInit`](ProbeInit) ([arguments](ProbeInit#arguments), [options](ProbeInit#options), [example](ProbeInit#example))
 * Scanning
-	* [`ProbeScan`](ProbeScan) ([arguments](ProbeScan#arguments), [options](ProbeScan#options), [example](ProbeScan#example))
+	* [`ProbeScan`](ProbeScan) ([options](ProbeScan#options), [example](ProbeScan#example))
 	* [`ProbeReset`](ProbeReset) ([options](ProbeReset#options), [example](ProbeReset#example))
 	* [`ProbeGetPoints`](ProbeGetPoints) ([options](ProbeGetPoints#options), [example](ProbeGetPoints#example))
 * Helper functions
