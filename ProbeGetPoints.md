@@ -12,7 +12,7 @@ This method admits no arguments nor options.
 
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
-ProbeScan[2, 0.1, MinimalSurface->True];
+ProbeScan[MinimalSurface->True];
 
 (* save the already calculated list of points into the variable pl *)
 pl = ProbeGetPoints[];
