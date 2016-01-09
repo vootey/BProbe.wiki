@@ -16,7 +16,7 @@ t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
 (* calculate some points *)
-ProbeScan[0.5];
+ProbeScan[StepSize->0.5];
 
 (* retrieve all quasi-coherent state corresponding to *)
 (* calculated points *)
