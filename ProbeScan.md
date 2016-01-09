@@ -31,10 +31,10 @@ Options | Description
 `MinimalSurface` | If one is lucky, the whole manifold is a "minimal surface" (of the displacement energy). In this case, one can significantly enhance the quality of the rasterized manifold by specifying `MinimalSurface->True`. Then the next three options become mostly irrelevant. Note, however, that this comes with a significant performance loss.<br>**Default:** `False`<br>**Example:** `MinimalSurface->True`
 `MaxEnergy` | If this value is set, the procedure only collects points whose displacement energy is below this number.<br>**Default:** ∞<br>**Example:** `MaxFunctionValue->2.1`
 `MaxEV` | The whole procedure does not make sense any more if the hierarchy of the Hesse matrix eigenvalues has broken down. The largest allowed "small" eigenvalue for collected points can be set with this option.<br>**Default:** ∞<br>**Example:** `MaxEVRatio->0.01`
-`MaxGradient` | On the semi-classical manifold, one expects the gradient to point in the tangential directions. This option allows to set the maximal allowed magnitude of the "transversal" component of the gradient. "Transversal" here means to be orthogonal to the plane spanned by the Hesse-Matrix eigenvectors corresponding to the 'small' eigenvalues. Note that setting this option comes with a significant performance loss.<br>**Default:** ∞<br>**Example:** `MaxGradient->0.3`
+`MaxGradient` | On the semi-classical manifold, one expects the gradient to point in the tangential directions. This option allows to set the maximal allowed magnitude of the "transversal" component of the gradient. "Transversal" here means to be orthogonal to the plane spanned by the Hesse-Matrix eigenvectors corresponding to the 'small' eigenvalues. Note, that setting this option comes with a significant performance cost.<br>**Default:** ∞<br>**Example:** `MaxGradient->0.3`
 `EnergyTracker` | Setting this option to `True` enables the status information panel to show the largest displacement energy value emerging during the calculation. The performance cost should be marginal in most cases.<br>**Default:** `False`<br>**Example:** `EnergyTracker->True`
 `EVTracker` | Setting this option to `True` enables the status information panel to show the largest "small" eigenvalue emerging during the calculation. The performance cost should be marginal in most cases.<br>**Default:** `False`<br>**Example:** `EVTracker->True`
-`GradientTracker`| Setting this option to `True` enables the status information panel to show the largest displacement energy gradient norm emerging during the calculation. Beware that the performance cost is not neglectible in most cases.<br>**Default:** `False`<br>**Example:** `GradientTracker->True`
+`GradientTracker`| Setting this option to `True` enables the status information panel to show the largest "transveral" component of displacement energy gradient emerging during the calculation. Beware that the performance cost is not neglectible in most cases.<br>**Default:** `False`<br>**Example:** `GradientTracker->True`
 `UpdateInterval` | Sets the update interval of the status information panel in seconds. This value shouldn't be chosen too small since it could negatively influence performance. The default value should serve you well in this regard.<br>**Default:** `0.1`<br>**Example:** `UpdateInterval->0.5`
 
 
@@ -44,7 +44,7 @@ Options | Description
 
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
-ProbeScan[2, 0.1, MinimalSurface->True];
+ProbeScan[MinimalSurface->True];
 ```
 The first three calls are familiar from our first [example](ProbeInit#example).
 The last call takes a few seconds while it calculates a point cloud corresponding to the semi-classical
