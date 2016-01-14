@@ -28,7 +28,7 @@ The methods constituting this package can be divided into three categories:
 	* [`MatrixRepSU2`](MatrixRepSU2) ([arguments](MatrixRepSU2#arguments), [example](MatrixRepSU2#example))
 	* [`MatrixRepSU3`](MatrixRepSU3) ([arguments](MatrixRepSU3#arguments), [example](MatrixRepSU3#example))
 
-The method [`ProbeScan`](ProbeScan) is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the coordinates of the collected points can be retrieved with the method [`ProbeGetPoints`](ProbeGetPoints). Information about their tangent space is given by [`ProbeGetTangentspaces`](ProbeGetTangentspaces).
+The method [`ProbeScan`](ProbeScan) is central. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the coordinates of the collected points can be retrieved with the method [`ProbeGetPoints`](ProbeGetPoints). Information about their tangent spaces is given by [`ProbeGetTangentspaces`](ProbeGetTangentspaces).
 
 The methods [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy), [`ProbeGetEnergies`](ProbeGetEnergies), [`ProbeGetGroundstate`](ProbeGetGroundstate), [`ProbeGetGroundstates`](ProbeGetGroundstates) and [`ProbeGetExpectedLocation`](ProbeGetExpectedLocation) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
