@@ -1,6 +1,6 @@
 `ProbeGetPoints` returns the [`List`](https://reference.wolfram.com/language/ref/List.html) of already calculated points. A point is itself represented as a [`List`](https://reference.wolfram.com/language/ref/List.html) consisting of d numbers.
 
-If for example [`ProbeScan`](ProbeScan) was not called before, the returned list is simply empty. The list is also always empty after calling [`ProbeReset`](ProbeReset) or [`ProbeInit`](ProbeInit).
+If for example [`ProbeScan`](ProbeScan) was not called before, the returned list simply consists of one point (the starting point).
 
 This method admits no arguments nor options.
 
