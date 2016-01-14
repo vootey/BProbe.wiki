@@ -2,7 +2,7 @@
 
 Be aware that not all points must have well defined tangent spaces, i.e. a list of basis vectors given by `ProbeGetTangentspaces` can be empty. This mostly depends on the [`ProbeScan`] option [MaxEV](ProbeScan#options) and on the surface itself. For example, self-intersecting surfaces do have singular points.
 
-Also note that the set of basis vectors can not be expected to be oriented.
+Also note that in general the set of basis vectors is not oriented.
 
 This method admits no arguments nor options.
 
