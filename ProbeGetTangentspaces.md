@@ -26,3 +26,4 @@ normals = Cross[#[[1]],#[[2]]]& /@ ProbeGetTangentspaces[];
 ```
 [`List`]: https://reference.wolfram.com/language/ref/List.html
 [`ProbeGetPoints`]: ProbeGetPoints
+[`ProbeScan`]: ProbeScan
