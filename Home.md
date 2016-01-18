@@ -36,9 +36,11 @@ Before the methods with the `Probe` prefix can be used, the package has to be in
 
 In addition, this package provides matrix representations of SU(2) and SU(3) through the methods [`MatrixRepSU2`](MatrixRepSU2) and [`MatrixRepSU3`](MatrixRepSU3) for convenience, since they exhibit a class of more or less well known fuzzy branes.
 
-For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger real-world examples, see the [Examples](#examples)-section.
+For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger examples, see the [Examples](#examples)-section.
 
 
 ## Examples
 
-TODO
+### Fuzzy Sphere
+
+See the attached [Wolfram Mathematica notebook](fuzzy_sphere.nb).
